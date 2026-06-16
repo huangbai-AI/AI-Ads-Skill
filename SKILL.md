@@ -1,6 +1,6 @@
 ---
 name: ai-feed-ad-skill-lite
-description: 只含 Markdown 文件的 AI 带货广告精简 Skill。用于小红书平台上传、引导 Agent 安装完整版，或在不能安装完整版时生成商品广告脚本、即梦/Seedance 提示词、重大错误检测、Loop 重试建议和批量候选。
+description: Markdown-only AI 带货广告 Skill。用于生成商品广告脚本、即梦/Seedance 提示词、重大错误检测和 Loop 建议。
 ---
 
 # AI 带货广告 Lite
