@@ -1,6 +1,6 @@
 ---
 name: ai-feed-ad-skill-lite
-description: Markdown-only AI 带货广告 Skill。用于生成商品广告脚本、即梦/Seedance 提示词、重大错误检测和 Loop 建议。
+description: 把商品图和卖点变成带货短视频脚本、画面提示词，并帮你检查成片里的明显穿帮问题。
 ---
 
 # AI 带货广告 Lite
